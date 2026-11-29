@@ -14,22 +14,22 @@ const HERO_HIGHLIGHTS = [
 
 const Hero: React.FC = () => {
   const containerVariants: Variants = {
-    hidden: { opacity: 0 },
+    hidden: { opacity: 1 },
     visible: {
       opacity: 1,
       transition: {
-        staggerChildren: 0.15,
-        delayChildren: 0.4,
+        staggerChildren: 0.08,
       },
     },
   };
 
+  // Keep above-the-fold LCP elements immediately visible (opacity: 1)
   const fadeInUp: Variants = {
-    hidden: { opacity: 0, y: 40 },
+    hidden: { opacity: 1, y: 8 },
     visible: {
       opacity: 1,
       y: 0,
-      transition: { duration: 0.7, ease: 'easeOut' },
+      transition: { duration: 0.35, ease: 'easeOut' },
     },
   };
 
