@@ -3,9 +3,88 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Koushik Podeti | Portfolio</title>
+
+    <!-- ══ Primary Meta ══════════════════════════════════════════ -->
+    <title>Koushik Podeti | Cybersecurity &amp; AI Engineering Portfolio</title>
+    <meta name="title" content="Koushik Podeti | Cybersecurity &amp; AI Engineering Portfolio" />
+    <meta name="description" content="Koushik Podeti is a cybersecurity student exploring AI engineering, intelligent threat detection, secure systems and innovative technology projects." />
+    <meta name="author" content="Koushik Podeti" />
+    <meta name="robots" content="index, follow" />
+
+    <!-- ══ Canonical ═════════════════════════════════════════════ -->
+    <link rel="canonical" href="https://koushik-portfolio-site.vercel.app/" />
+
+    <!-- ══ Open Graph ════════════════════════════════════════════ -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://koushik-portfolio-site.vercel.app/" />
+    <meta property="og:title" content="Koushik Podeti | Cybersecurity &amp; AI Engineering Portfolio" />
+    <meta property="og:description" content="Koushik Podeti is a cybersecurity student exploring AI engineering, intelligent threat detection, secure systems and innovative technology projects." />
+    <meta property="og:image" content="https://koushik-portfolio-site.vercel.app/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Koushik Podeti — Cybersecurity &amp; AI Engineering Portfolio" />
+    <meta property="og:site_name" content="Koushik Podeti Portfolio" />
+
+    <!-- ══ Twitter Card ══════════════════════════════════════════ -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:url" content="https://koushik-portfolio-site.vercel.app/" />
+    <meta name="twitter:title" content="Koushik Podeti | Cybersecurity &amp; AI Engineering Portfolio" />
+    <meta name="twitter:description" content="Koushik Podeti is a cybersecurity student exploring AI engineering, intelligent threat detection, secure systems and innovative technology projects." />
+    <meta name="twitter:image" content="https://koushik-portfolio-site.vercel.app/og-image.png" />
+
+    <!-- ══ Favicon ═══════════════════════════════════════════════ -->
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    <!-- ══ Preconnect Fonts ══════════════════════════════════════ -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+
+    <!-- ══ JSON-LD: Person ═══════════════════════════════════════ -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "@id": "https://koushik-portfolio-site.vercel.app/#person",
+      "name": "Koushik Podeti",
+      "alternateName": ["KoushikPodeti", "koushikpodeti"],
+      "url": "https://koushik-portfolio-site.vercel.app/",
+      "description": "Koushik Podeti is a cybersecurity student at VNR VJIET exploring AI engineering, intelligent threat detection, secure systems and innovative technology projects.",
+      "sameAs": [
+        "https://github.com/podetivenkatakoushik",
+        "https://www.linkedin.com/in/koushik-podeti-2516a6375/",
+        "https://leetcode.com/u/KOUSHIKPODETI/"
+      ],
+      "jobTitle": "B.Tech CSE (Cybersecurity) Student",
+      "alumniOf": {
+        "@type": "CollegeOrUniversity",
+        "name": "VNR Vignana Jyothi Institute of Engineering and Technology"
+      },
+      "knowsAbout": [
+        "Cybersecurity",
+        "Artificial Intelligence",
+        "Python",
+        "Network Security",
+        "AI Engineering"
+      ]
+    }
+    </script>
+
+    <!-- ══ JSON-LD: WebSite ══════════════════════════════════════ -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "Koushik Podeti Portfolio",
+      "url": "https://koushik-portfolio-site.vercel.app/",
+      "publisher": {
+        "@id": "https://koushik-portfolio-site.vercel.app/#person"
+      }
+    }
+    </script>
+
+    <!-- ══ Tailwind CSS (CDN) & Original Dark Theme Config ═══════ -->
     <script src="https://cdn.tailwindcss.com"></script>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
     <script>
       tailwind.config = {
         theme: {
@@ -26,7 +105,7 @@
             }
           }
         }
-      }
+      };
     </script>
     <style>
       body {
@@ -55,21 +134,17 @@
         border: 1px solid rgba(255, 255, 255, 0.08);
       }
     </style>
-  <script type="importmap">
-{
-  "imports": {
-    "framer-motion": "https://esm.sh/framer-motion@^12.34.0",
-    "react/": "https://esm.sh/react@^19.2.4/",
-    "react": "https://esm.sh/react@^19.2.4",
-    "react-dom/": "https://esm.sh/react-dom@^19.2.4/",
-    "lucide-react": "https://esm.sh/lucide-react@^0.563.0"
-  }
-}
-</script>
-<link rel="stylesheet" href="/index.css">
-</head>
+  </head>
   <body>
-    <div id="root"></div>
-  <script type="module" src="/index.tsx"></script>
-</body>
+    <div id="root">
+      <main style="max-width:800px;margin:0 auto;padding:2rem;font-family:Inter,sans-serif">
+        <h1>Koushik Podeti</h1>
+        <p>Official portfolio of Koushik Podeti (KoushikPodeti) — B.Tech CSE (Cybersecurity) Student at VNR VJIET specializing in Cybersecurity &amp; AI Engineering.</p>
+        <p>Projects: DeadDrop (Secure File Exchange), ClipMind (AI-Powered Second Brain), RoutineForge, AI-Powered Healthcare Expenditure Prediction &amp; Reduction, and Quantum-Inspired Cyber Threat Detection for Digital Signature Security.</p>
+        <p>Certifications: Google Cybersecurity Professional Certificate (Google / Coursera, Completed), Vulnerability Scanning and Exploitation Boot Camp (DevTown, Completed).</p>
+        <p>Contact: <a href="mailto:koushikpodeti@gmail.com">koushikpodeti@gmail.com</a></p>
+      </main>
+    </div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
 </html>

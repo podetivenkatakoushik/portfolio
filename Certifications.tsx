@@ -1,7 +1,7 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import { Award, CheckCircle } from 'lucide-react';
-import { CERTIFICATIONS } from './constants';
+import { CERTIFICATIONS } from './data/portfolio-data';
 
 const Certifications: React.FC = () => {
   return (
@@ -13,7 +13,9 @@ const Certifications: React.FC = () => {
           viewport={{ once: true }}
           className="text-center mb-16"
         >
-          <h2 className="text-3xl md:text-4xl font-bold mb-4 text-white">Certifications</h2>
+          <h2 className="text-3xl md:text-4xl font-bold mb-4 text-white">
+            Certifications
+          </h2>
           <p className="text-slate-400">Continuous learning and validation</p>
         </motion.div>
 
@@ -28,23 +30,28 @@ const Certifications: React.FC = () => {
               className="group flex flex-col sm:flex-row items-center gap-6 p-6 rounded-2xl bg-slate-900/50 border border-slate-800 hover:border-brand-blue/40 hover:bg-slate-800/40 transition-all hover:shadow-[0_0_15px_rgba(59,130,246,0.1)]"
             >
               <div className="w-16 h-16 rounded-full bg-slate-800 flex items-center justify-center shrink-0 border border-slate-700 group-hover:border-brand-blue/50 group-hover:scale-110 transition-all">
-                 <Award className="text-brand-blue" size={32} />
+                <Award className="text-brand-blue" size={32} />
               </div>
-              
+
               <div className="text-center sm:text-left flex-1">
                 <h3 className="text-xl font-bold text-white mb-1 group-hover:text-brand-blue transition-colors">
                   {cert.title}
                 </h3>
                 <p className="text-slate-400 text-sm">
-                  Issued by <span className="text-slate-300 font-medium">{cert.issuer}</span> • {cert.date}
+                  Issued by{' '}
+                  <span className="text-slate-300 font-medium">
+                    {cert.issuer}
+                  </span>
+                  {cert.platform ? ` • ${cert.platform}` : ''}
                 </p>
               </div>
 
-              <div className="hidden sm:block">
-                 <div className="w-10 h-10 rounded-full bg-green-500/10 flex items-center justify-center text-green-500">
-                    <CheckCircle size={20} />
-                 </div>
-              </div>
+              {cert.status && (
+                <div className="flex items-center gap-2 px-3 py-1.5 rounded-full bg-green-500/10 text-green-400 text-xs font-medium border border-green-500/20">
+                  <CheckCircle size={16} />
+                  {cert.status}
+                </div>
+              )}
             </motion.div>
           ))}
         </div>

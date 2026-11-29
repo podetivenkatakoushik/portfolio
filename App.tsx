@@ -3,9 +3,11 @@ import Navbar from './Navbar';
 import Hero from './Hero';
 import Skills from './Skills';
 import About from './About';
-import FeatureCards from './FeatureCards';
 import Projects from './Projects';
+import Research from './Research';
 import Certifications from './Certifications';
+import Achievements from './Achievements';
+import Education from './Education';
 import Contact from './Contact';
 import Footer from './Footer';
 import BackgroundAnimation from './BackgroundAnimation';
@@ -18,11 +20,13 @@ function App() {
         <Navbar />
         <main>
           <Hero />
-          <Skills />
           <About />
-          <FeatureCards />
+          <Skills />
           <Projects />
+          <Research />
           <Certifications />
+          <Achievements />
+          <Education />
           <Contact />
         </main>
         <Footer />
